@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Website Amr</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="image/The Nike Swoosh is certainly the most famous brand….jpg">
+
+</head>
+<body>
+    <button class="show-btn" onclick="showContent()">VIEW PROFILE</button>
+
+    <div class="container" id="mainContent" style="display:none;">
+        <header>
+            <img src="image/nike-removebg-preview.png" alt="Logo" class="logo" 
+            style="width: 100px; height: 50px; display: block; margin: 0 auto;">
+
+             
+            <h1>PROJECT AMR</h1>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+        </header>
+        <main>
+            <section id="home">
+                <h2>Welcome to My Website</h2>
+                <p>This is a simple project website created by Amr Faiz Harharah.</p>
+                <p style="margin: auto;">10C</p>
+                <section id="about">
+    <h2>About Project AMR</h2>
+    <p>
+        Inspired by the spirit of Nike, Project AMR is more than just a simple website —
+        it’s about pushing boundaries, exploring creativity, and embracing the mindset
+        of <strong>“Just Do It.”</strong>
+    </p>
+    <p>
+        This site represents determination, progress, and style — blending modern design
+        with the bold energy of sport and innovation. Just like Nike, it’s about moving
+        forward with confidence and leaving an impact.
+    </p>
+    <p>
+        Project AMR is not only a personal journey in web development but also a reminder
+        that greatness comes from taking the first step, and never stopping.
+    </p>
+</section>
+            </section>
+            <hr>
+            <hr>
+            <section id="services">
+                <h2>Wishlist</h2>
+                <p>1. Nike Air Max 270</p>
+                <img src="image/airmax270.png" alt="Nike Air Max 270" style="width:200px;height:auto;">
+                <p>2. Nike Air Force 1</p>
+                <img src="image/airmax.jpg" alt="Nike Air Force 1" style="width:200px;height:auto;">
+                <p>3. Nike Dunk Low</p>
+                <img src="image/dunklow.jpg" alt="Nike Dunk Low" style="width:200px;height:auto;">
+            </section>
+            <hr>
+            <hr>
+            <section id="contact">
+                <h2>Contact Me</h2>
+                <p>Email: amr0112@student.abudzar.sch.id</p>
+                <p>Phone: +62 812-8597-7215</p>
+
+            
+
+          
+      
+
+                
+
+    </div>
+    <script>
+        function showContent() {
+            document.querySelector('.show-btn').style.display = 'none';
+            document.getElementById('mainContent').style.display = 'block';
+        }
+    </script>
+    
+</body>
+</html>

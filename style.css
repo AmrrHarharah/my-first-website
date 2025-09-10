@@ -1,0 +1,114 @@
+body {
+            background: linear-gradient(135deg, #afafaf 0%, #363636 100%);
+            font-family: 'FuturaStdBoldOblique', Arial, sans-serif;
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            
+        }
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+.container {
+    width: 80%;
+    margin: auto;
+    overflow: hidden;
+    background-color: aliceblue;
+    padding: 10px;
+}
+header h1 {
+    font-family: 'FuturaStdBoldOblique', Arial, sans-serif;
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+    font-size: 2.5em;
+
+}
+main p{
+    font-family: 'FuturaStdBoldOblique', Arial, sans-serif;
+    text-align: center;
+    margin-bottom: 20px;
+    padding: 20px;
+}
+section {
+    font-family: 'FuturaStdBoldOblique', Arial, sans-serif;
+    text-align: left;
+    margin-bottom: 20px;
+    padding: 20px;
+}
+nav ul {
+    list-style: none;
+    padding: 0;
+    text-align: center;
+    
+}
+nav ul li {
+    display: inline;
+    margin: 0 15px;
+    
+}
+nav ul li a {
+    text-decoration: none;
+    color: #727272;
+    font-weight: bold;
+    transition: color 0.3s;
+    font-size: 1.1em;
+}
+nav ul li a:hover {
+    color: #000000;
+}
+
+section {
+    text-align: center;
+    margin-bottom: 20px;
+    padding: 20px;
+}
+
+@font-face {
+  font-family: 'Futura Heavy Oblique';
+  src: url('fonts/Futura Heavy Oblique.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'FuturaStdBoldOblique';
+  src: url('fonts/Futura Std Bold Oblique.ttf') format('truetype');
+  font-weight: bold;
+  font-style: oblique;
+}
+
+.show-btn {
+            padding: 18px 38px;
+            font-size: 1.2em;
+            background: #fff;
+            color: #007acc;
+            border: none;
+            border-radius: 12px;
+            cursor: pointer;
+            box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+            transition: background 0.3s, color 0.3s;
+            display: block;
+            margin: 20px auto;
+        }
+.show-btn:hover {
+            background: #007acc;
+            color: #fff;
+        }
+.container {
+            display: none;
+            background: #fff;
+            border-radius: 18px;
+            box-shadow: 0 8px 32px rgba(0,0,0,0.15);
+            padding: 36px 28px;
+            animation: fadeIn 1s;
+            max-width: 700px;
+}
+@keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
